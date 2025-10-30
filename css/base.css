@@ -1,0 +1,35 @@
+:root {
+  --page-bg: #daeaeF;
+  --paper: #fff;
+  --accent: #ba5c24;
+  --accent-dark: #934619;
+  --shadow: rgba(17, 55, 82, 0.75);
+  --content-max: 1160px;
+  color: #111;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--page-bg);
+}
+
+body {
+  min-width: 280px;
+  overflow-x: hidden;
+  background: var(--page-bg);
+  color: #111;
+}
+
+.page-shell {
+  position: relative;
+  width: min(calc(100% - 2rem), var(--content-max));
+  min-height: 100vh;
+  margin-inline: auto;
+  background: var(--paper);
+}
+
+.main-content {
+  min-width: 0;
+  padding: 0 clamp(1.1rem, 5%, 3.8rem) 3rem;
+}
+
+a {
+  color: inherit;
+}
