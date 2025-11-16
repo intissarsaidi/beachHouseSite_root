@@ -1,0 +1,27 @@
+.slider-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  padding-top: 0.85rem;
+}
+
+.dot {
+  width: 0.95rem;
+  height: 0.95rem;
+  border-radius: 50%;
+  background: #bbb;
+  cursor: pointer;
+  transition: background-color 180ms ease, transform 180ms ease;
+}
+
+.dot:hover,
+.dot:focus-visible,
+.dot.is-active {
+  background: #717171;
+  outline: none;
+  transform: scale(1.1);
+}
+
+.dot:focus-visible {
+  box-shadow: 0 0 0 3px rgb(186 92 36 / 35%);
+}
