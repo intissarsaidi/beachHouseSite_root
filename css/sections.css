@@ -1,0 +1,86 @@
+.welcome-section {
+  margin-bottom: clamp(1.25rem, 3vw, 2rem);
+}
+
+.heading,
+.subhead,
+.sideHead,
+.price {
+  color: var(--accent);
+}
+
+.heading {
+  max-width: 100%;
+  margin-bottom: 0.9rem;
+  font-size: clamp(1.7rem, 3vw, 2.1rem);
+  font-weight: 700;
+  line-height: 1.15;
+  overflow-wrap: anywhere;
+}
+
+.p1,
+.infoText {
+  max-width: 100%;
+  font-size: clamp(1rem, 1.3vw, 1.06rem);
+  line-height: 1.25;
+  overflow-wrap: anywhere;
+}
+
+.subhead {
+  margin-bottom: clamp(1rem, 2vw, 1.5rem);
+  font-size: clamp(1.45rem, 2.5vw, 1.8rem);
+  line-height: 1.2;
+}
+
+.feature-list {
+  display: grid;
+  gap: clamp(2.2rem, 5vw, 4.2rem);
+}
+
+.feature {
+  min-width: 0;
+  display: grid;
+  grid-template-columns: minmax(9rem, 13rem) minmax(0, 1fr);
+  gap: clamp(1rem, 2vw, 1.5rem);
+  align-items: start;
+  opacity: 1;
+  transform: none;
+}
+
+.feature-copy {
+  min-width: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .js .feature {
+    opacity: 0;
+    transform: translateY(0.8rem);
+    transition: opacity 450ms ease, transform 450ms ease;
+  }
+
+  .js .feature.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.sideimg {
+  width: 100%;
+  aspect-ratio: 1.48 / 1;
+  object-fit: cover;
+}
+
+.sideHead {
+  margin-bottom: 0.8rem;
+  font-size: clamp(1.35rem, 2.4vw, 1.6rem);
+  line-height: 1.15;
+}
+
+.infoText {
+  margin-bottom: 0.8rem;
+}
+
+.price {
+  font-size: clamp(0.95rem, 1.5vw, 1.05rem);
+  font-weight: 700;
+}
